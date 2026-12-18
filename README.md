@@ -4,9 +4,13 @@ It has my name on it, the Hack Club logo, and a gaming controller to represent m
 # BOM
 PCB
 NFC chip (U1): NT3H2111W0FHKH 2.57EUR
+
 LED (D1): C2296 0.07EUR
+
 47 Ohm resistor (R1): C23182 0.0075EUR
+
 220nF capacitor (C1): C21120 0.026EUR
+
 
 ![alt text](image-2.png)
 ![alt text](image-3.png)
