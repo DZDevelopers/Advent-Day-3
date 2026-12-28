@@ -12,7 +12,7 @@ LED (D1): C2296 0.07EUR
 220nF capacitor (C1): C21120 0.026EUR
 
 
-![alt text](image-2.png)
+![alt text](<img width="884" height="701" alt="image" src="https://github.com/user-attachments/assets/31c23ab1-30b6-4aff-bff0-34c7a5d7c00b" />)
 ![alt text](image-3.png)
 ![alt text](image-4.png)
 ![alt text](image-5.png)
